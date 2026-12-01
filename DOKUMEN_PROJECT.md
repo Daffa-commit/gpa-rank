@@ -2,9 +2,9 @@
 
 **GPA Rank: Sistem Peringkat Prestasi Mahasiswa Berbasis Skor Komposit**
 
-- Mata Kuliah: [nama mata kuliah]
-- Kelompok: [nomor/nama kelompok]
-- Dosen Pengampu: [nama dosen]
+- Mata Kuliah: Pemrograman Web Berbasis Framework
+- Kelompok: GPA Rank
+- Dosen Pengampu: Mr. Widi Widayat 
 - Universitas Muhammadiyah Surakarta
 - Tahun 2026
 
@@ -18,9 +18,9 @@
 
 | No | Nama | NIM | Peran |
 | --- | --- | --- | --- |
-| 1 | [Nama] | [NIM] | Anggota 1 (Fondasi & Akun) |
-| 2 | [Nama] | [NIM] | Anggota 2 (Akademik) |
-| 3 | [Nama] | [NIM] | Anggota 3 (Kontribusi & Verifikasi) |
+| 1 | Ahsanu Amal | L200240101 | Anggota 1 (Fondasi & Akun) |
+| 2 | Gandhi Probo P | L200240128 | Anggota 2 (Akademik) |
+| 3 | M Daffa Haydar A | L200240142 | Anggota 3 (Kontribusi & Verifikasi) |
 
 ### 1.3 Deskripsi Aplikasi
 
