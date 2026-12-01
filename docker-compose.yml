@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    working_dir: /var/www
+    user: "1000:1000"
+    environment:
+      HOME: /tmp
+      COMPOSER_HOME: /tmp/composer
+    volumes:
+      - ./gpa-rank:/var/www
+    ports:
+      - "8000:8000"
+    tty: true
+    stdin_open: true
+    command: tail -f /dev/null
