@@ -7,7 +7,7 @@ services:
       HOME: /tmp
       COMPOSER_HOME: /tmp/composer
     volumes:
-      - ./gpa-rank:/var/www
+      - .:/var/www
     ports:
       - "8000:8000"
     tty: true

@@ -1,5 +1,0 @@
-.git
-gpa-rank/vendor
-gpa-rank/node_modules
-gpa-rank/database/*.sqlite
-*.log
